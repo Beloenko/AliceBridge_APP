@@ -500,6 +500,7 @@ class EquasarHandler(http.server.BaseHTTPRequestHandler):
             "scbh.yandex.net",
             "quasar.yasmina.yango.com",
             "scbh.yasmina.funtechservices.com",
+            "scbh.yasmina.yango.com",
         ):
             raise ValueError("Unknown upstream host")
         last = (None, b"")
@@ -1346,6 +1347,7 @@ class EquasarHandler(http.server.BaseHTTPRequestHandler):
                 "scbh.yandex.net",
                 "quasar.yasmina.yango.com",
                 "scbh.yasmina.funtechservices.com",
+                "scbh.yasmina.yango.com",
             )
         )
         if not ALLOW_UPSTREAM and not register_only:
@@ -1432,6 +1434,7 @@ DNS_NAMES = {
     b"scbh.yandex.net",
     b"quasar.yasmina.yango.com",
     b"scbh.yasmina.funtechservices.com",
+    b"scbh.yasmina.yango.com",
 }
 DNS_UPSTREAMS = [("127.0.0.1", 53), ("1.1.1.1", 53), ("8.8.8.8", 53)]
 

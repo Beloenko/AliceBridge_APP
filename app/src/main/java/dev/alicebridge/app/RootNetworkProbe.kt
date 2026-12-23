@@ -23,6 +23,7 @@ class RootNetworkProbe(
                 "quasar.yandex.net",
                 "quasar.yandex.ru",
                 "scbh.yasmina.funtechservices.com",
+                "scbh.yasmina.yango.com",
                 "quasar.yasmina.yango.com",
             )
         ) {
